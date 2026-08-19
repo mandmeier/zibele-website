@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zibele.com/sitemap.xml
